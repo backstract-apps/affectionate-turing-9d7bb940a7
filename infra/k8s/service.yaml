@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: affectionate-turing-9d7bb940a7-srv
+spec:
+  selector:
+    app: affectionate-turing-9d7bb940a7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
